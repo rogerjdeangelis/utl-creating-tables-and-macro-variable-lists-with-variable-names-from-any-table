@@ -1,0 +1,9 @@
+
+  Obs    name
+-----  ------
+    1  Name
+    2  Sex
+    3  Age
+    4  Height
+    5  Weight
+

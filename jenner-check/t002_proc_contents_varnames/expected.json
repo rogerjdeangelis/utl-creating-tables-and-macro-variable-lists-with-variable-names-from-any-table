@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T05:36:28Z",
+  "_captured_run_id": "r_a9f9dc56726d452fbaf260b4015981ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: PROC CONTENTS data=class",
+    "NOTE: PROC CONTENTS: OUT=xpocon created with 5 variables",
+    "NOTE: PROC CONTENTS completed: 19 observations, 5 variables",
+    "NOTE: PROC PRINT completed: 5 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

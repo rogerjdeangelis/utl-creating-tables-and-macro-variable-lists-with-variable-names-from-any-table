@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sql_describe_table",
+  "source_file": "utl-creating-tables-and-macro-variable-lists-with-variable-names-from-any-table.sas",
+  "source_blob_sha": "019edb64d383c3e1b518d2e7d3e85ac372feec65",
+  "source_commit": "ce83061c2a780abac3170d64af2df5c3e1403516",
+  "notes": "Technique 10 of 10 in the source file: PROC SQL DESCRIBE TABLE to echo the CREATE TABLE DDL (names, types, lengths, labels) of a table to the log. Run against sashelp.class exactly as the author wrote it; the DDL lands in the log rather than the listing, matching real SAS behavior, so this bundle's expected result is pinned via log_contains rather than output. No data substitution needed."
+}
