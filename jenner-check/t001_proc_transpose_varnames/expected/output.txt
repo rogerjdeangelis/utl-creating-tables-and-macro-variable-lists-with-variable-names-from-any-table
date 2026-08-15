@@ -1,0 +1,9 @@
+
+  Obs  _NAME_           _LABEL_
+-----  ------  ----------------
+    1  Name    Student Name
+    2  Sex     Gender
+    3  Age     Age in years
+    4  Height  Height in inches
+    5  Weight  Weight in pounds
+

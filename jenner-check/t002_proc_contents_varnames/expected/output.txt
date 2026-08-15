@@ -1,0 +1,29 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: class
+Observations:  19
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ----------------
+  1  Age        Num      8          Age in years
+  2  Height     Num      8          Height in inches
+  3  Name      Char      8          Student Name
+  4  Sex       Char      1          Gender
+  5  Weight     Num      8          Weight in pounds
+
+-------------------------------------------------------------------------------
+
+
+  Obs    NAME
+-----  ------
+    1  Age
+    2  Height
+    3  Name
+    4  Sex
+    5  Weight
+

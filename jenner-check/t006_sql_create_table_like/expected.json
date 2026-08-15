@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T05:36:28Z",
+  "_captured_run_id": "r_1c9ad7adc5484c1e8a83eccdde4b83fc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: PROC SQL",
+    "NOTE: Table clone created, with 5 columns and 0 rows.",
+    "NOTE: PROC CONTENTS data=clone",
+    "NOTE: PROC CONTENTS completed: 0 observations, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

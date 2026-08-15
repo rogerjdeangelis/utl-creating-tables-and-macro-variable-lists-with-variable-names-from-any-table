@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_contents_varnames",
+  "source_file": "utl-creating-tables-and-macro-variable-lists-with-variable-names-from-any-table.sas",
+  "source_blob_sha": "019edb64d383c3e1b518d2e7d3e85ac372feec65",
+  "source_commit": "ce83061c2a780abac3170d64af2df5c3e1403516",
+  "notes": "Technique 2 of 10 in the source file: PROC CONTENTS with OUT=xpocon(keep=name) to write only the variable-name column to an output table. Run against sashelp.class exactly as the author wrote it, plus a PROC PRINT to surface the result; no data substitution needed."
+}
